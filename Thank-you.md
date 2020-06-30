@@ -3,6 +3,6 @@
 
 ## THANK YOU for debtap! 
 
-It allowed me to (please no judgment) install prospect-mail from the deb package, after I couldn't find it in AUR, could get makepkg to work, etc.
+It allowed me to (please no judgment) install prospect-mail from the deb package, after I couldn't find it in AUR, could not get makepkg to work, etc.
 
 Appreciation - Sam
